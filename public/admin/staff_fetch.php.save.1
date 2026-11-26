@@ -1,0 +1,11 @@
+<?php
+require __DIR__ . '/../../includes/auth.php';
+require __DIR__ . '/../../includes/db.php';
+requireRole('admin');
+
+header('Content-Type: application/json');
+
+/* 1️⃣ Define pagination + search */
+$page = max(1, (int)($_GET['page'] ?? 1));
+$limit = 10;
+$offset = ($page

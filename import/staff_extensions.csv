@@ -1,0 +1,294 @@
+Center,Department/Group,Description,Ext. No.
+Bomet OHC,PSD,Bomet Reception,1800
+Bomet OHC,Medicine,Bomet Doctor RM 1,1803
+Bomet OHC,Medicine,Bomet Doctor RM 2,1804
+Bomet OHC,Nursing,Bomet Triage,1802
+Bomet OHC,Pathology,Bomet Phleb,1807
+Bomet OHC,Pharmacy,Bomet Pharmacy,1801
+Bomet OHC,Pathology,Bomet Lab,1806
+Bomet OHC,Nursing,Bomet Procedure Room,1814
+Bungoma OHC,PSD,Bungoma Reception,1660
+Bungoma OHC,Pharmacy,Bungoma Pharmacy,1661
+Bungoma OHC,Medicine,Bungoma Doctors RM1,1663
+Bungoma OHC,Medicine,Bungoma Dr room 2,1664
+Bungoma OHC,Dental,Bungoma Dental,1670
+Bungoma OHC,Nursing,Bungoma Triage,1662
+Bungoma OHC,Pathology,Bungoma Lab,1666
+Busia OHC,PSD,Busia Reception,1620
+Busia OHC,Pharmacy,Busia Pharmacy,1621
+Busia OHC,Nursing,Busia Triage,1622
+Busia OHC,Medicine,Busia Doctors RM 1,1623
+Busia OHC,Radiology,Busia X-Ray room,1631
+Busia OHC,Pathology,Busia Lab,1626
+Busia OHC,Pathology,Busia Phleb,1627
+Busia OHC,Medicine,Busia Doctors RM 2,1624
+Busia OHC,Medicine,Busia Doctors RM 3,1625
+Busia OHC,Dental,Busia Dental,1630
+Busia OHC,Radiology,Busia Ultrasound Room,1632
+Busia OHC,Medicine,Busia Doctors RM 4,1635
+Eldoret OHC,PSD,Eldoret PSD,1820
+Eldoret OHC,Pharmacy,Eldoret Pharmacy,1821
+Eldoret OHC,Nursing,Eldoret Triage,1822
+Eldoret OHC,Pathology,Eldoret Laboratory,1826
+Eldoret OHC,Medicine,Eldoret Doctors RM 1,1823
+Eldoret OHC,Medicine,Eldoret Doctors RM 2,1824
+Eldoret OHC,Dental,Eldoret Dental,1830
+Main Hosp.,Executive,Legal (Tracy Mammu),1018
+Main Hosp.,FMS,Head of Facility (Bashir),1012
+Homabay OHC,Radiology,Homabay Radiology,1751
+Homabay OHC,Nursing,Homabay Triage,1753
+Homabay OHC,Pharmacy,Homabay Pharmacy,1742
+Homabay OHC,Pathology,Homabay Lab,1746
+Homabay OHC,PSD,Homabay Reception,1740
+Homabay OHC,Medicine,Homabay Consultation RM1,1743
+Kakamega OHC,PSD,Kakamega PSD,1600
+Kakamega OHC,Pharmacy,Kakamega Pharmacy,1601
+Kakamega OHC,Nursing,Kakamega Triage,1602
+Kakamega OHC,Pathology,Kakamega Lab,1606
+Kakamega OHC,Medicine,Kakamega Doctor RM 1,1603
+Kakamega OHC,Medicine,Kakamega Doctor RM 2,1604
+Kakamega OHC,Radiology,Kakamega Radiology,1611
+Kakamega OHC,Physiotherapy,Kakamega Physio,1613
+Kakamega OHC,Finance,Kakamega Dispatch,1616
+Kericho OHC,PSD,Kericho PSD,1680
+Kericho OHC,Pharmacy,Kericho Pharmacy,1681
+Kericho OHC,Nursing,Kericho Triage,1682
+Kericho OHC,Pathology,Kericho Lab,1686
+Kericho OHC,Pathology,Kericho Phleb,1687
+Kericho OHC,Medicine,Kericho Doctor RM 1,1683
+Kericho OHC,Medicine,Kericho Doctor RM 2,1684
+Kericho OHC,Nursing,Kericho Oberservation Room,1694
+Kibuye OHC,Medicine,Kibuye Consultation RM 2,1644
+Kibuye OHC,Medicine,Kibuye Consultation RM 3,1645
+Kibuye OHC,Nursing,Kibuye CCC Triage,1654
+Kibuye OHC,Pharmacy,Kibuye CCC Pharmacy,1655
+Kibuye OHC,Nursing,Kibuye Triage,1642
+Kibuye OHC,PSD,Kibuye Reception,1640
+Kibuye OHC,Pharmacy,Kibuye Pharmacy,1641
+Kibuye OHC,Pathology,Kibuye Laboratory,1646
+Kibuye OHC,Medicine,Kibuye Consultation RM 1,1643
+Kimilili OHC,PSD,Kimilili Reception,1720
+Kimilili OHC,Pharmacy,Kimilili Pharmacy,1721
+Kimilili OHC,Nursing,Kimilili Triage,1722
+Kimilili OHC,Pathology,Kimilili Lab,1726
+Kimilili OHC,Pathology,Kimilili Phleb,1727
+Kimilili OHC,Medicine,Kimilili Doctor RM 1,1723
+Kimilili OHC,Medicine,Kimilili Doctor RM 2,1724
+Kisii OHC,Switchboard,Kisii Switchboard,1500
+Kisii OHC,Nursing,Kisii Triage,1520
+Kisii OHC,Nursing,Kisii Theatre,1521
+Kisii OHC,Medicine,Kisii Doctor,1540
+Kisii OHC,Medicine,Kisii Doctor Rm 2,1541
+Kisii OHC,Pathology,Kisii Phleb,1562
+Kisii OHC,Radiology,Kisii Radiology,1530
+Kisii OHC,Nursing,Kisii Nursing Station OP,1522
+Kisii OHC,FMS,Kisii Biomedical Office,1523
+Kisii OHC,MMD,Kisii MMD,1571
+Kisii OHC,Nursing,KISII MAIN THEATRE,1524
+Kisii OHC,PSD,KISII RECEPTION 1,1501
+Kisii OHC,Nursing,KISII IP,1551
+Kisii OHC,Nursing,Kisii Theatre,1525
+Kisii OHC,Nursing,Kisii Op Room 2,1526
+Kisii OHC,Nursing,Kisii Renal,1527
+Kisii OHC,Pathology,Kisii Phleb,1561
+Kisii OHC,PSD,Kisii Reception,1503
+Kisii OHC,Pharmacy,Kisii Pharmacy,1550
+Kisii OHC,Pathology,Kisii Lab,1560
+Kisii OHC,ICT,Kisii IT Office,1570
+Kisii OHC,Credit Control,KISII CREDIT CONTROL,1573
+Kisii OHC,Executive,Kisii Manager,1506
+Kisii OHC,Pharmacy,KISII PHARMACY,1553
+Kitale OHC,PSD,Kitale PSD,1700
+Kitale OHC,Pharmacy,Kitale Pharmacy,1701
+Kitale OHC,Medicine,Kitale Doctor RM 1,1703
+Kitale OHC,Pathology,Kitale Lab,1706
+Kitale OHC,Eye Care,Kitale Eye Clinic,1709
+Kitale OHC,Nursing,Kitale Triage,1702
+Kitale OHC,Medicine,Kitale Doctor RM 2,1704
+Main Hosp.,Radiology,CT Scan Room,1797
+Main Hosp.,Radiology,MRI,1798
+Main Hosp.,Radiology,Radiology Manager (Gadson),1460
+Main Hosp.,Switchboard,Operator,1000
+Main Hosp.,Nursing,HDU,1382
+Main Hosp.,Nursing,Nursing Education,1370
+Main Hosp.,Catering,Catering Corridor,1490
+Main Hosp.,Nursing,Medical Ward I,1372
+Main Hosp.,Customer Service,Triage A&E,1075
+Main Hosp.,Medicine,A&E,1401
+Main Hosp.,Pathology,Haematology,1275
+Main Hosp.,MRD,Medical Records 2,1242
+Main Hosp.,MRD,MRD Manager,1240
+Main Hosp.,Medicine,Dr. Rafique,1404
+Main Hosp.,Medicine,Dr Ghanem,1411
+Main Hosp.,Pharmacy,Pharmacy OutPatient,1302
+Main Hosp.,Medicine,Counsellor,1450
+Main Hosp.,Nursing,OPD Triage,1340
+Main Hosp.,Security,Main Gate,1059
+Main Hosp.,PSD,Dr Okel,1171
+Main Hosp.,Switchboard,Operator 2,1001
+Main Hosp.,Switchboard,Switchboard Supervisor,1002
+Main Hosp.,Executive,Executive Office (Board Room),1019
+Main Hosp.,Medicine,Dr Farida Office,1412
+Main Hosp.,Nursing,Director Nursing Services (Lucy),1013
+Main Hosp.,Customer Service,Customer Service (Tabitha),1070
+Main Hosp.,Quality,Quality Office,1074
+Main Hosp.,Executive,Executive Secretary,1010
+Main Hosp.,ICT,ICT Office (Erick),1205
+Main Hosp.,HR,OSH Manager,1040
+Main Hosp.,PSD,MCH Reception,1173
+Main Hosp.,Nursing,MCH Nurses Room 1,1343
+Main Hosp.,Medicine,Dr Sikuku (Obs/Gynae),1413
+Main Hosp.,Credit Control,WELFARE OFFICE,1138
+Main Hosp.,Finance,Cash Office,1105
+Main Hosp.,Medicine,Dr Juma (Obs/Gynae),1414
+Main Hosp.,Catering,Catering Supervisor (Manager),1482
+Main Hosp.,Catering,Coffee Shop,1489
+Main Hosp.,FMS,Bio Med (Office),1253
+Main Hosp.,Housekeeping,House Keeping (Manager),1480
+Main Hosp.,HR,OSH Office,1044
+Main Hosp.,Nursing,Acute Care Unit (Nursing station),1383
+Main Hosp.,Nursing,Maternity Nursing Station I,1384
+Main Hosp.,Nursing,Maternity Nursing Station II,1385
+Main Hosp.,Nursing,Infection Control,1386
+Main Hosp.,Pharmacy,Main CSSD,1235
+Main Hosp.,Finance,Entitlement Officer,1379
+Main Hosp.,PSD,Billing Reception,1172
+Main Hosp.,Customer Service,OPD Registration Desk,1083
+Main Hosp.,Medicine,RMO Room 1,1402
+Main Hosp.,Medicine,Consultation Room,1415
+Main Hosp.,Nursing,Emergency Room Area,1405
+Main Hosp.,PSD,Paediatric OPD Reception,1182
+Main Hosp.,Nursing,Paediatric Ward,1388
+Main Hosp.,Nursing,Paediatric OPD Triage,1344
+Main Hosp.,Medicine,Paediatric OPD Drs Room 1,1416
+Main Hosp.,Medicine,Paediatric OPD Drs Room 2,1417
+Main Hosp.,Nursing,Surgical Clinic,1390
+Main Hosp.,Medicine,Medical Director / Pathologist,1014
+Main Hosp.,PSD,Lab Reception,1178
+Main Hosp.,Pathology,Lab Biochemistry,1262
+Main Hosp.,Pathology,Lab Manager,1260
+Main Hosp.,Pathology,Lab Phlebotomy,1266
+Main Hosp.,Pathology,LAB QA,1267
+Main Hosp.,Pathology,Lab Secretary,1268
+Main Hosp.,PSD,Patient Services Manager,1160
+Main Hosp.,Credit Control,Credit Control,1132
+Main Hosp.,PSD,Main Reception,1109
+Main Hosp.,PSD,NHIF Desk,1163
+Main Hosp.,MRD,Medical Records,1244
+Main Hosp.,PSD,Admissions Desk,1080
+Main Hosp.,MRD,MRD Go Down,1243
+Main Hosp.,Radiology,Radiology Reception,1287
+Main Hosp.,PSD,Radiology PSD,1164
+Main Hosp.,Medicine,A&E,1404
+Main Hosp.,Medicine,Dr Okel,1418
+Main Hosp.,Medicine,Dr Okumu,1419
+Main Hosp.,Medicine,Dr Lomatayo,1420
+Main Hosp.,PSD,OPD Secretary,1186
+Main Hosp.,Switchboard,Operator Emergency,1001
+Main Hosp.,Nursing,Pavilion ward (Nurses Station),1377
+Main Hosp.,Catering,New Cafeteria,1487
+Main Hosp.,Nursing,Surgical Ward (Nurses station),1376
+Main Hosp.,Nursing,Theatre,1445
+Main Hosp.,Nursing,CSSD Theatre,1446
+Main Hosp.,Nursing,Theatre Store,1447
+Main Hosp.,Nursing,Theatre Recovery,1448
+Main Hosp.,Physiotherapy,Physiotherapy Reception,1184
+Main Hosp.,Physiotherapy,Physiotherapist,1320
+Main Hosp.,Pharmacy,Pharmacy Inpatient,1303
+Main Hosp.,Pharmacy,Pharmacy Out-patient,1304
+Main Hosp.,Security,Security Control,1065
+Main Hosp.,Security,Security 2nd Floor,1067
+Main Hosp.,Security,Security Emergency Entrance,1055
+Main Hosp.,Security,Security Administration Block,1056
+Main Hosp.,Security,Rear Parking,1057
+Main Hosp.,Security,Security Supervisor,1050
+Main Hosp.,Medicine,Dr Owuor HP (Physician),1422
+Main Hosp.,PSD,Doctors Plaza Secretary,1168
+Main Hosp.,Medicine,Dr Tony,1424
+Main Hosp.,Medicine,Dr Odeny,1425
+Main Hosp.,Dental,Dental Unit (Surgery Room),1877
+Main Hosp.,Medicine,Dr Parmar,1426
+Main Hosp.,Medicine,Dr Oyieko,1427
+Main Hosp.,Nursing,Renal Unit Nurses/Dialysis Room,1348
+Main Hosp.,Medicine,Room F2,1428
+Main Hosp.,Medicine,Dr. Chepkwony,1429
+Main Hosp.,Nursing,New Dr Plaza Triage,1349
+Main Hosp.,PSD,New Plaza Reception,1170
+Main Hosp.,Medicine,New Dr Plaza 3,1431
+Main Hosp.,Nursing,Oncology Room1,1433
+Main Hosp.,Nursing,Oncology Room 2,1434
+Main Hosp.,Medicine,Oncology 3 (Dr. Mayani),1441
+Main Hosp.,PSD,Allibhoy Secretary,1167
+Main Hosp.,Medicine,Dr Allibhoy,1442
+Main Hosp.,Medicine,Bahadhurs Office,1257
+Main Hosp.,PSD,Eye Clinic Reception,1166
+Main Hosp.,Medicine,Eye Clinic Consultation Rm 1,1442
+Main Hosp.,Medicine,Eye Clinic Doctors Room,1443
+Main Hosp.,Credit Control,Credit Control Discharges,1134
+Main Hosp.,Pharmacy,Plaza Pharmacy,1305
+Main Hosp.,Catering,Westend Staffroom,1768
+Main Hosp.,PSD,Dental Unit (Reception),1861
+Main Hosp.,Finance,Finance Secretary,1100
+Main Hosp.,HR,Head of HR (Loice),1017
+Main Hosp.,MMD,MMD Store,1226
+Main Hosp.,MMD,MMD Pharmacy,1227
+Main Hosp.,Finance,Finance Manager (Mr. Paul),1101
+Main Hosp.,Finance,Head Of Finance (Mr. David),1016
+Main Hosp.,Finance,Payroll Office (Mr. Erick),1104
+Main Hosp.,Finance,Finance Creditors,1121
+Main Hosp.,Finance,Finance Dispatch 1,1142
+Main Hosp.,Finance,Finance Dispatch 2,1143
+Main Hosp.,Finance,Finance Dispatch 3,1144
+Main Hosp.,Finance,Finance Dispatch 4,1145
+Main Hosp.,HR,HR Office (Fred),1033
+Main Hosp.,Catering,Kitchen (Support Services),1484
+Main Hosp.,Executive,Head of Outreach,1030
+Main Hosp.,Finance,Assistant Internal Auditor,1112
+Main Hosp.,Finance,Finance Debtors,1123
+Main Hosp.,HR,HR Manager (Denis),1031
+Main Hosp.,Finance,Finance Debtor 2,1124
+Main Hosp.,Marketing,Marketing Office (Rita),1021
+Main Hosp.,Finance,Internal Auditor,1110
+Main Hosp.,HR,HR Office 2 (Sam),1034
+Main Hosp.,MMD,MMD Stocks Manager,1221
+Main Hosp.,ICT,ICT Manager (Nelson),1200
+Main Hosp.,ICT,ICT Office (Lucy),1201
+Main Hosp.,Credit Control,Credit Control (Discharges),1136
+Main Hosp.,Nursing,Nurse Special clinic,1350
+Main Hosp.,ICT,ICT Office (Crispus),1203
+Main Hosp.,MMD,MED Surg Stores,1230
+Main Hosp.,MMD,MMD Security Entrance,1061
+Main Hosp.,MMD,MMD Receiving Bay,1231
+Main Hosp.,ICT,ICT Office (Benard),1204
+Main Hosp.,Housekeeping,Laundry Main,1488
+Main Hosp.,Finance,Finance Manager (Bryan),1102
+Main Hosp.,Marketing,Marketing Office (Erick),1022
+Main Hosp.,ICT,ICT Office (Anderson),1202
+Main Hosp.,Pathology,LAB - Microbiology section,1271
+Main Hosp.,Pathology,LAB - Molecular section,1272
+Main Hosp.,Pathology,LAB - Histology section,1273
+Main Hosp.,Pathology,LAB - OPD Phlebotomy,1274
+Migori OHC,PSD,Migori Reception,1780
+Migori OHC,Pharmacy,Migori Pharmacy,1781
+Migori OHC,Pathology,Migori Lab,1786
+Migori OHC,Medicine,Migori Doctor RM 1,1783
+Migori OHC,Medicine,Migori Doctor RM 2,1784
+Migori OHC,Nursing,Migori Procedure RM,1794
+Migori OHC,Dental,Migori Dental,1790
+Migori OHC,Nursing,Migori Triage,1782
+Nyamira OHC,PSD,Nyamira PSD,1840
+Nyamira OHC,Pharmacy,Nyamira Pharmacy,1841
+Nyamira OHC,Nursing,Nyamira Triage,1842
+Nyamira OHC,Medicine,Nyamira Doctors RM 1,1843
+Nyamira OHC,Medicine,Nyamira Doctors RM2,1844
+Nyamira OHC,Pathology,Nyamira Lab,1846
+Nyamira OHC,Pathology,Nyamira Phleb,1847
+Westend OHC,PSD,Westend Reception,1760
+Westend OHC,Pharmacy,Westend Pharmacy,1761
+Westend OHC,Nursing,Westend Triage,1762
+Westend OHC,Nursing,Westend Observation,1774
+Westend OHC,Medicine,Westend Doctor Rm 1,1763
+Westend OHC,Medicine,Westend Doctor Rm 2,1764
+Westend OHC,Pathology,Westend Laboratory,1766
+Westend OHC,Pathology,Westend Phleb,1767
+Westend OHC,Medicine,Westend Doctor Rm 3,1765
